@@ -1,0 +1,561 @@
+/* ==========================================================
+   style.css
+
+   HOW THIS FILE IS ORGANISED
+   1. Variables   -> colours, fonts, corner roundness (change here first)
+   2. Base        -> page background, text, links, scrolling
+   3. Navbar
+   4. Screens     -> every section is one full-screen "page"
+   5. Home
+   6. About
+   7. Skills
+   8. Projects
+   9. Experience
+   10. Contact
+   11. Mobile      -> changes for small screens
+   ========================================================== */
+
+
+/* ---------- 1. VARIABLES ----------
+   Change a colour here and it updates everywhere. */
+:root {
+  /* Dark theme colours (default) */
+  --bg: #0d0d0d;          /* page background (black) */
+  --surface: #171717;     /* cards */
+  --line: #2a2a2a;        /* thin border lines */
+  --text: #f4efef;        /* main text (also the white strip on cards) */
+  --muted: #a39b9d;       /* softer grey text */
+  --pink: #ea638c;        /* main pink */
+  --on-pink: #0d0d0d;     /* text colour placed on top of pink */
+
+  /* Fonts */
+  --font-head: "Poppins", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius: 4px;          /* corner roundness. Use 0 for fully square. */
+  --nav-h: 71px;          /* height of the navbar */
+}
+
+/* Light theme: replaces the dark values when <html> has data-theme="light" */
+[data-theme="light"] {
+  --bg: #faf6f6;
+  --surface: #ffffff;
+  --line: #e6dcdd;
+  --text: #141414;
+  --muted: #6b6264;
+}
+
+
+/* ---------- 2. BASE ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }  /* removes default spacing */
+
+html {
+  scroll-behavior: smooth;                /* clicking a nav link glides to the section */
+  scroll-padding-top: var(--nav-h);       /* sections stop just below the navbar */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* Pink outline shows when someone uses the keyboard (good for accessibility) */
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+
+/* .container keeps content centred with equal side space (text stays left aligned) */
+.container { width: min(1100px, 90%); margin: 0 auto; }
+
+
+/* ---------- 3. NAVBAR ----------
+   Everything sits on the RIGHT side of the bar. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 70px;
+}
+
+.nav-right { display: flex; align-items: center; gap: 2rem; }
+.nav-links { display: flex; gap: 1.8rem; }
+
+.nav-links a {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--muted);
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+}
+.nav-links a:hover { color: var(--text); }
+.nav-links a.active { color: var(--text); border-bottom-color: var(--pink); }  /* section you are on */
+
+/* Small square button used for "Light mode" and "Menu" */
+.small-btn {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--text);
+  background: transparent;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+.small-btn:hover { border-color: var(--pink); color: var(--pink); }
+
+.menu-btn { display: none; }   /* only shown on mobile (see section 9) */
+
+
+/* ---------- 4. SCREENS ----------
+   Every section is at least one full screen tall (the screen minus the navbar).
+   On desktop, scrolling "snaps" from one section to the next. */
+.screen {
+  min-height: calc(100vh - var(--nav-h));
+  scroll-snap-align: start;
+}
+
+@media (min-width: 861px) {
+  html { scroll-snap-type: y mandatory; }
+}
+
+/* Shared style for the big page titles */
+.page { padding: 10vh 0 2.5rem; }          /* 10vh = space above the title */
+
+.page-title {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 9vw, 7.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.page-subtitle {
+  margin-top: 1rem;
+  max-width: 55ch;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* Small pink label used above headings inside cards */
+.label {
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pink);
+  margin-bottom: 0.4rem;
+}
+
+
+/* ---------- 5. HOME ----------
+   Three zones down the screen:
+     name + label -> upper left
+     intro        -> lower left
+     icons        -> bottom right */
+.hero {
+  display: flex;
+  flex-direction: column;
+  padding: 14vh 0 5.5rem;     /* top space / bottom space */
+}
+
+/* Wrapper so the "CS student" label can sit on the top-left of the name */
+.name-wrap { position: relative; padding-top: 2.6rem; }
+
+.tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: var(--pink);
+  color: var(--on-pink);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--radius);
+}
+
+/* Your full name on ONE line. clamp(smallest, flexible, biggest) adapts to the screen. */
+.hero-name {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 9vw, 7.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  animation: rise 0.8s ease both;   /* the name slides up when the site opens */
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* margin-top = gap between the name and the intro */
+.hero-intro { margin-top: 12vh; max-width: 50ch; font-size: 1.2rem; color: var(--muted); }
+
+/* Social icons: no borders, pushed to the bottom right */
+.hero-links {
+  margin-top: auto;          /* fills the free space above the icons */
+  padding-top: 3rem;
+  align-self: flex-end;
+  display: flex;
+  gap: 1.6rem;
+}
+
+/* Icon styles (shared with the About page) */
+.hero-links a, .side-links a { display: block; }
+.hero-links a:hover, .side-links a:hover { color: var(--pink); }
+.hero-links svg, .side-links svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+  fill: none;
+  stroke: currentColor;       /* uses the text colour, so it works in both themes */
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+
+/* ---------- 6. ABOUT ----------
+   title upper left, text lower left, icons stacked on the right */
+.about-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;     /* icons end at the same line as the text */
+  gap: 3rem;
+  margin-top: 12vh;          /* gap between the title and the text */
+}
+
+/* justify = both edges straight; hyphens: auto avoids big gaps between words */
+.about-text { max-width: 68ch; text-align: justify; hyphens: auto; }
+
+.side-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin-bottom: 0.4rem;     /* small nudge so the last icon lines up with the last text line */
+}
+
+
+/* ---------- 7. SKILLS ----------
+   Three cards in a "bento" layout:
+        +----------------+-----------------------------+
+        | Programming    | AI & Machine Learning       |
+        +----------------+-----------------------------+
+        | Design (wide card across the bottom)         |
+        +----------------------------------------------+ */
+
+/* Two columns, the second is 1.7 times wider. Change 1fr 1.7fr to resize. */
+.skills-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 1rem;
+  margin-top: 5vh;           /* space between the subtitle and the cards */
+}
+
+/* One card (white strip on top; also used on the Projects section) */
+.skill-card, .project-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--text);
+  border-radius: var(--radius);
+}
+.skill-card { padding: 1.3rem 1.5rem; }
+
+/* The Design card stretches across both columns */
+.skill-card.wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;   /* same split as above, so edges line up */
+  gap: 1rem;
+  align-items: start;
+}
+
+.skill-card h2 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+.skill-card.wide h2 { margin-bottom: 0; }
+
+/* Groups inside a card: stacked, with a thin line between them */
+.skill-group + .skill-group {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Class "two" puts the groups side by side, with a vertical line between */
+.card-groups.two { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.5rem; }
+.card-groups.two .skill-group + .skill-group {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--line);
+}
+.skill-card.wide .card-groups.two { grid-template-columns: 1fr 1fr; }
+
+.skill-group h3 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pink);
+  margin-bottom: 0.4rem;
+}
+
+.skill-list li { font-size: 0.85rem; line-height: 1.55; }
+.skill-list.cols { columns: 2; column-gap: 1rem; }   /* class "cols" = two columns */
+.skill-list.cols li { break-inside: avoid; }
+
+
+/* ---------- 8. PROJECTS ----------
+   Two columns side by side: technical (left), design (right).
+   Each column shows ONE project at a time; scroll inside the column to see the next.
+   The section is exactly one screen tall on desktop, with empty space around it. */
+.projects-screen { display: flex; flex-direction: column; padding-bottom: 5rem; }
+
+@media (min-width: 861px) {
+  .projects-screen { height: calc(100vh - var(--nav-h)); }
+}
+
+.projects-body {
+  flex: 1;
+  min-height: 0;             /* lets the columns scroll instead of growing */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 5vh;
+}
+
+.project-col { display: flex; flex-direction: column; min-height: 0; }
+
+/* Column heading: title on the left, "01 / 05" counter on the right */
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 0.7rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.section-title h2 { font-family: var(--font-head); font-weight: 700; font-size: 1.3rem; }
+.counter { font-family: var(--font-head); font-weight: 500; font-size: 0.85rem; color: var(--muted); }
+
+/* The list inside each column. It scrolls, and "snaps" to one project at a time. */
+.project-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+/* A project card is a link that opens GitHub or Behance in a new tab.
+   min-height: 100% = each card is at least as tall as the list, so only one shows at a time. */
+.project-card {
+  flex: 0 0 auto;
+  min-height: 100%;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1.5rem 1.7rem;
+}
+.project-card:hover { border-color: var(--pink); border-top-color: var(--text); }
+.project-card .label { margin-bottom: 0.25rem; }
+
+.project-card h3 { font-family: var(--font-head); font-weight: 700; font-size: 1.4rem; line-height: 1.25; }
+.card-overview { font-size: 0.95rem; line-height: 1.6; }
+.card-meta { font-size: 0.85rem; line-height: 1.5; color: var(--muted); }
+.card-link { margin-top: auto; font-family: var(--font-head); font-weight: 600; font-size: 0.85rem; color: var(--pink); }
+
+/* Preview image on design cards. It fills the free space above the text. */
+.card-preview, .card-img {
+  flex: 1;
+  min-height: 140px;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+.card-preview { display: grid; place-items: center; background: var(--bg); color: var(--muted); font-size: 0.85rem; }
+
+
+/* ---------- 9. EXPERIENCE ----------
+   Four tall cards side by side (same card style as Skills). */
+.exp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 5vh; }
+.exp-card { min-height: 46vh; padding: 1.4rem 1.2rem; }   /* tall, narrow cards */
+@media (max-width: 1000px) { .exp-grid { grid-template-columns: repeat(2, 1fr); } .exp-card { min-height: 0; } }
+
+.exp-card .label { margin-bottom: 0.6rem; }        /* the duration */
+.exp-card h2 { margin-bottom: 0.15rem; }
+.exp-org { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.9rem; }
+
+/* Bullet list with a small pink dash */
+.bullets li { position: relative; padding-left: 1.1rem; font-size: 0.88rem; line-height: 1.55; }
+.bullets li + li { margin-top: 0.3rem; }
+.bullets li::before { content: "–"; position: absolute; left: 0; color: var(--pink); }
+
+
+/* ---------- 10. CONTACT ----------
+   Two columns under the title:
+     left  -> contact links (icon box + label + link text)
+     right -> a small form, lined up with the right edge of the page */
+.contact-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-top: 6vh;
+}
+
+/* One link row */
+.contact-row { display: flex; align-items: center; gap: 1rem; }
+.contact-row + .contact-row { margin-top: 1rem; }
+
+.contact-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--pink);
+}
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.contact-row:hover .contact-icon { border-color: var(--pink); }
+
+.contact-row .label { color: var(--muted); margin-bottom: 0; }   /* small grey label */
+.contact-value { display: block; font-size: 0.95rem; line-height: 1.4; }
+.contact-row:hover .contact-value { color: var(--pink); }
+
+/* The form: small, with its right edge lined up with the navbar */
+.contact-form {
+  width: 100%;
+  max-width: 440px;
+  justify-self: end;
+  display: grid;
+  grid-template-columns: 1fr 1fr;     /* name and email side by side */
+  gap: 0.8rem;
+}
+.field { display: flex; flex-direction: column; }
+.field.full { grid-column: 1 / -1; }   /* message takes the full width */
+.field .label { margin-bottom: 0.3rem; }
+
+input, textarea {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.8rem;
+  width: 100%;
+}
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.6; }
+input:focus, textarea:focus { outline: none; border-color: var(--pink); }
+textarea { resize: none; min-height: 84px; }
+
+.submit-btn {
+  justify-self: start;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--on-pink);
+  background: var(--pink);
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+}
+.submit-btn:hover { opacity: 0.88; }
+
+
+/* ---------- 11. MOBILE (screens narrower than 860px) ---------- */
+@media (max-width: 860px) {
+  .menu-btn { display: block; }          /* show the Menu button */
+
+  /* Links become a dropdown list under the navbar, hidden until Menu is clicked */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-links.open { display: flex; }     /* main.js adds "open" on click */
+  .nav-links a { padding: 1rem 5%; border-bottom: 1px solid var(--line); }
+  .nav-right { gap: 0.8rem; }
+
+  /* Sections are only as tall as their content (except Home) */
+  .screen { min-height: 0; }
+  .hero { min-height: calc(100vh - var(--nav-h)); }
+  .page { padding-top: 4rem; }
+  .hero-intro { margin-top: 3rem; }      /* smaller gap on phones */
+
+  /* About: icons go in a row under the text */
+  .about-body { flex-direction: column; align-items: flex-start; margin-top: 3rem; gap: 2.5rem; }
+  .side-links { flex-direction: row; }
+
+  /* Skills: cards stack in one column */
+  .skills-wrap { grid-template-columns: 1fr; margin-top: 2rem; }
+  .skill-card.wide { grid-template-columns: 1fr; }
+  .card-groups.two, .skill-card.wide .card-groups.two { grid-template-columns: 1fr; gap: 0; }
+  .card-groups.two .skill-group + .skill-group {
+    margin-top: 1rem; padding: 1rem 0 0; border-left: 0; border-top: 1px solid var(--line);
+  }
+
+  /* Projects: columns stack, lists no longer scroll inside themselves */
+  .projects-body { grid-template-columns: 1fr; margin-top: 2rem; }
+  .project-list { overflow: visible; }
+  .project-card { min-height: 0; }
+  .card-preview, .card-img { flex: none; aspect-ratio: 16 / 9; }
+  .counter { display: none; }
+
+  /* Experience and Contact */
+  .exp-grid { grid-template-columns: 1fr; margin-top: 2rem; }
+  .contact-body { grid-template-columns: 1fr; margin-top: 2rem; }
+  .contact-form { grid-template-columns: 1fr; max-width: none; justify-self: stretch; }
+}
+
+/* Respect people who turn off animations on their device */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  html { scroll-behavior: auto; }
+}

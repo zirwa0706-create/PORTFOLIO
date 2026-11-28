@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zirwa | Computer Science Student</title>
+
+  <!-- Fonts from Google Fonts (needs internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Our own styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <div class="nav-right">
+        <nav id="nav-links" class="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="small-btn">Light mode</button>
+        <button id="menu-toggle" class="small-btn menu-btn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== THE WEBSITE IS ONE PAGE MADE OF FULL-SCREEN SECTIONS.
+       Scrolling snaps from one section to the next, and the navbar links jump to them. ===== -->
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="container screen hero">
+
+    <!-- 1. Label + full name (upper left) -->
+    <div class="name-wrap">
+      <span class="tag">CS student</span>
+      <!-- CHANGE: write your full name here -->
+      <h1 class="hero-name">Zirwa Tul Islam</h1>
+    </div>
+
+    <!-- 2. Intro text (lower left) -->
+    <p class="hero-intro">
+      Hi, I’m Zirwa.<br>
+      A Computer Science student interested in AI, software development, and building useful things with technology.
+    </p>
+
+    <!-- 3. Social icons (bottom right)
+         CHANGE: replace each # with your real link (the email one needs your address) -->
+    <div class="hero-links">
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/zirwa-9b3602387/" target="_blank" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/zirwa0706-create" target="_blank" aria-label="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.2 2.5 5 2.9 5 2.9a5 5 0 0 0-.1 3.7A5.4 5.4 0 0 0 3.5 10.3c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+      </a>
+
+      <!-- Instagram (DesignzLab) -->
+      <a href="https://www.instagram.com/designz.lab/" target="_blank" aria-label="DesignzLab on Instagram">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5"/></svg>
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:zirwa.0706@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="container screen page">
+
+    <h1 class="page-title">About me</h1>
+
+    <!-- Text on the left, social icons on the right -->
+    <div class="about-body">
+
+      <!-- Your about text (one paragraph) -->
+      <div class="about-text">
+        <p>
+          I’m Zirwa, currently pursuing a Bachelor’s degree in Computer Science. My work so far includes projects in Python, web development, databases, and machine learning, giving me exposure to different technologies and aspects of software development. AI/ML has particularly caught my interest so far. I’ve explored it through coursework, practical assignments, and independent projects, developing a better understanding of how machine learning systems work. Outside of computer science, I’m also a brand designer. I work on visual identities, typography, layouts, and the details that bring a brand together. This portfolio brings together my technical projects, academic work, and selected design projects. It’s a look at what I’ve worked on, what I’ve learned, and the kind of work I enjoy doing.
+        </p>
+      </div>
+
+      <!-- Social icons. CHANGE: use the same links as the home page -->
+      <div class="side-links">
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/zirwa-9b3602387/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/zirwa0706-create" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.2 2.5 5 2.9 5 2.9a5 5 0 0 0-.1 3.7A5.4 5.4 0 0 0 3.5 10.3c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+        </a>
+
+        <!-- Instagram (DesignzLab) -->
+        <a href="https://www.instagram.com/designz.lab/" target="_blank" aria-label="DesignzLab on Instagram">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5"/></svg>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:zirwa.0706@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="container screen page">
+
+    <h1 class="page-title">Skills &amp; Tools.</h1>
+    
+
+    <!-- Cards: Programming (top left), AI & ML (top right), Design (bottom, full width).
+         To add a skill, add one list line (li) inside the right card. -->
+    <div class="skills-wrap">
+
+      <!-- ===== CARD: Programming & Development ===== -->
+      <section class="skill-card">
+        <h2>Programming &amp; Development</h2>
+        <div class="card-groups">
+          <div class="skill-group">
+            <h3>Languages &amp; Web Technologies</h3>
+            <ul class="skill-list cols">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Development Tools</h3>
+            <ul class="skill-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>XAMPP</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CARD: AI & Machine Learning ===== -->
+      <section class="skill-card">
+        <h2>AI &amp; Machine Learning</h2>
+        <div class="card-groups two">
+          <div class="skill-group">
+            <h3>Concepts &amp; Techniques</h3>
+            <ul class="skill-list">
+              <li>ML</li>
+              <li>Supervised &amp; Unsupervised Learning</li>
+              <li>Classification &amp; Clustering</li>
+              <li>Data Preprocessing</li>
+              <li>Feature Engineering</li>
+              <li>Model Training &amp; Evaluation</li>
+              <li>NLP</li>
+              <li>Transformers</li>
+              <li>TF-IDF</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Libraries &amp; Tools</h3>
+            <ul class="skill-list">
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+              <li>Scikit-learn</li>
+              <li>BeautifulSoup</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CARD: Design ===== -->
+      <section class="skill-card wide">
+        <h2>Design</h2>
+        <div class="card-groups two">
+          <div class="skill-group">
+            <h3>Design Skills</h3>
+            <ul class="skill-list">
+              <li>Brand Identity Design</li>
+              <li>Logo Design</li>
+              <li>Typography</li>
+              <li>Layout &amp; Composition</li>
+              <li>Visual Design</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Design Software</h3>
+            <ul class="skill-list">
+              <li>Adobe Illustrator</li>
+              <li>Adobe Photoshop</li>
+              <li>Inkscape</li>
+              <li>Figma</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="container screen page projects-screen">
+    <h1 class="page-title">Projects.</h1>
+
+    <!-- Two columns side by side. Each column shows ONE project at a time; scroll inside it to see the next.
+         To add a project: copy one whole card (the <a> ... </a> block) and change the text and link. -->
+    <div class="projects-body">
+
+      <!-- LEFT: technical projects -->
+      <div class="project-col">
+        <div class="section-title"><h2>Technical projects</h2><span class="counter"></span></div>
+        <div class="project-list">
+
+          <!-- Stock News Reaction Predictor -->
+          <a class="project-card" href="https://github.com/zirwa0706-create/AI-engineering/tree/main/final_project" target="_blank" rel="noopener">  <!-- CHANGE: put the GitHub link in href -->
+            <span class="label">AI project</span>
+            <h3>Stock News Reaction Predictor</h3>
+            <p class="card-overview">A news headline rarely says which stock it affects or how the market reacted. This project connects the two. It collects company news, identifies the stock each headline is about, and matches it with real price data, accounting for market hours and weekends. Each headline is then labeled Spike, Crash, or Neutral based on how unusual the price move was for that stock. A fine-tuned FinBERT model learns from these labels and predicts the market reaction from a headline alone.</p>
+            <div><span class="label">Built with</span><p class="card-meta">Python · FinBERT · Hugging Face Transformers · PyTorch · spaCy · pandas · yfinance</p></div>
+            <span class="card-link">View on GitHub ↗</span>
+          </a>
+          <!-- Pollution & Air Quality Analyzer -->
+          <a class="project-card" href="https://github.com/zirwa0706-create/Pollution-and-Air-Quality-Analyzer" target="_blank" rel="noopener">  <!-- CHANGE: put the GitHub link in href -->
+            <span class="label">Data analysis project</span>
+            <h3>Pollution &amp; Air Quality Analyzer</h3>
+            <p class="card-overview">A Python and Pandas tool that cleans and merges two years of hourly pollution and weather data for Sargodha, then answers questions about air quality through a menu-based interface. It solves the problem of raw readings not showing when the air is worst, how often it exceeds WHO limits, or what conditions go with it.</p>
+            <div><span class="label">Built with</span><p class="card-meta">Python · Pandas</p></div>
+            <span class="card-link">View on GitHub ↗</span>
+          </a>
+          <!-- Smart Co-Working Space Management System -->
+          <a class="project-card" href="#" target="_blank" rel="noopener">  <!-- CHANGE: put the GitHub link in href -->
+            <span class="label">Database semester project</span>
+            <h3>Smart Co-Working Space Management System</h3>
+            <p class="card-overview">A database project for running a co-working space. I analyzed the requirements and designed a normalized MySQL schema (1NF to 3NF) with 8 entities, 4 workspace types and a pricing structure. A web app lets members register and book workspaces, with forms connected to the database for real-time data operations.</p>
+            <div><span class="label">Built with</span><p class="card-meta">MySQL · PHP · HTML · CSS · XAMPP</p></div>
+            <span class="card-link">View on GitHub ↗</span>
+          </a>
+          <!-- To-Do Application -->
+          <a class="project-card" href="https://github.com/zirwa0706-create/To-Do" target="_blank" rel="noopener">  <!-- CHANGE: put the GitHub link in href -->
+            <span class="label">Web application</span>
+            <h3>To-Do Application</h3>
+            <p class="card-overview">A productivity-focused task manager for organizing tasks in detail. Tasks can be created and rescheduled, tracked on a calendar and sorted into categories, with pinned categories, a task bucket recovery system and a quote management system.</p>
+            <div><span class="label">Built with</span><p class="card-meta">HTML · CSS · JavaScript · Flask</p></div>
+            <span class="card-link">View on GitHub ↗</span>
+          </a>
+          <!-- SOLO Audio Player -->
+          <a class="project-card" href="https://github.com/zirwa0706-create/solo" target="_blank" rel="noopener">  <!-- CHANGE: put the GitHub link in href -->
+            <span class="label">Web application</span>
+            <h3>SOLO Audio Player</h3>
+            <p class="card-overview">A minimal, dark themed audio player centered around peaceful and halal audio content: nasheeds, vocals-only tracks, Quran recitations and ambience. It has playback, track navigation and volume controls, with category-based browsing and a responsive interface.</p>
+            <div><span class="label">Built with</span><p class="card-meta">HTML · CSS · JavaScript</p></div>
+            <span class="card-link">View on GitHub ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: design projects -->
+      <div class="project-col">
+        <div class="section-title"><h2>Design projects</h2><span class="counter"></span></div>
+        <div class="project-list">
+
+          <!-- CRUMB -->
+          <a class="project-card" href="https://www.behance.net/gallery/229187521/CRUMB_cookies-branding-and-packaging" target="_blank" rel="noopener">  <!-- CHANGE: put the Behance link in href -->
+            <!-- CHANGE: replace the next line with <img class="card-img" src="assets/images/your-file.jpg" alt="CRUMB"> -->
+            <img class="card-img" src="images/crumb.png" alt="CRUMB brand identity">
+            <span class="label">Cookie Brand Identity</span>
+            <h3>CRUMB</h3>
+            <p class="card-overview">Designed a comprehensive branding system featuring logos, packaging, loyalty cards, social media assets, and marketing collateral.</p>
+            <span class="card-link">View on Behance ↗</span>
+          </a>
+          <!-- SAGE -->
+          <a class="project-card" href="https://www.behance.net/gallery/225412083/SAGE_-skincare-oil-branding-and-packaging-design" target="_blank" rel="noopener">  <!-- CHANGE: put the Behance link in href -->
+            <!-- CHANGE: replace the next line with <img class="card-img" src="assets/images/your-file.jpg" alt="SAGE"> -->
+            <img class="card-img" src="images/sage.png" alt="SAGE brand identity">
+            <span class="label">Botanical Skincare Brand</span>
+            <h3>SAGE</h3>
+            <p class="card-overview">Developed a clean visual identity including logo, packaging, business cards, and marketing materials.</p>
+            <span class="card-link">View on Behance ↗</span>
+          </a>
+          <!-- Indulge -->
+          <a class="project-card" href="https://www.behance.net/gallery/252502617/INDULGE_CHOCOLATE-BRANDING" target="_blank" rel="noopener">  <!-- CHANGE: put the Behance link in href -->
+            <!-- CHANGE: replace the next line with <img class="card-img" src="assets/images/your-file.jpg" alt="Indulge"> -->
+            <img class="card-img" src="images/indulge.png" alt="INDULGE brand identity">
+            <span class="label">Chocolate Brand Identity</span>
+            <h3>Indulge</h3>
+            <p class="card-overview">Created a premium visual identity including custom logo, packaging, billboard, and brand assets.</p>
+            <span class="card-link">View on Behance ↗</span>
+          </a>
+          <!-- Melo -->
+          <a class="project-card" href="https://www.behance.net/gallery/224465219/Melo_-ice-cream-branding-packaging-and-visual-identity" target="_blank" rel="noopener">  <!-- CHANGE: put the Behance link in href -->
+            <!-- CHANGE: replace the next line with <img class="card-img" src="assets/images/your-file.jpg" alt="Melo"> -->
+            <img class="card-img" src="images/melo.png" alt="MELO brand identity">
+            <span class="label">Ice Cream Brand Identity</span>
+            <h3>Melo</h3>
+            <p class="card-overview">Designed a playful brand identity with custom illustrations, packaging, posters, and promotional materials.</p>
+            <span class="card-link">View on Behance ↗</span>
+          </a>
+          <!-- Midday -->
+          <a class="project-card" href="#" target="_blank" rel="noopener">  <!-- CHANGE: put the Behance link in href -->
+            <!-- CHANGE: replace the next line with <img class="card-img" src="assets/images/your-file.jpg" alt="Midday"> -->
+            <img class="card-img" src="images/midday.png" alt="MIDDAY brand identity">
+            <span class="label">Sandwich Brand Identity</span>
+            <h3>Midday</h3>
+            <p class="card-overview">Developing a complete brand identity including logo, mascot, packaging, brand patterns, menus, and promotional materials.</p>
+            <span class="card-link">View on Behance ↗</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="container screen page">
+    <h1 class="page-title">Experience.</h1>
+
+    <!-- CHANGE: replace XYZ names, [Duration] and [University Name] with your own details -->
+    <div class="exp-grid">
+
+      <!-- AI/ML Trainee -->
+      <article class="skill-card exp-card">
+        <span class="label">[Duration:1.5 Month]</span>
+        <h2>AI/ML Trainee</h2>
+        <p class="exp-org">Limeox · AI/ML Foundation Program</p>
+        <ul class="bullets">
+          <li>Received training under the guidance of AI/ML industry specialists.</li>
+          <li>Worked with machine learning, NLP, transformers, data processing, and model evaluation.</li>
+          <li>Applied concepts through practical exercises and projects using Python libraries.</li>
+        </ul>
+      </article>
+      <!-- Operations Lead -->
+      <article class="skill-card exp-card">
+        <span class="label">[current]</span>
+        <h2>Operations Lead</h2>
+        <p class="exp-org">Programming Society · Department of Computer Science,UOS</p>
+        <ul class="bullets">
+          <li>Coordinate society events, workshops, and technical sessions.</li>
+          <li>Manage announcements, registrations, and scheduling.</li>
+          <li>Help ensure the smooth execution of society activities.</li>
+        </ul>
+      </article>
+      <!-- Volunteer -->
+      <article class="skill-card exp-card">
+        <span class="label">[Duration:1 Month]</span>
+        <h2>Volunteer</h2>
+        <p class="exp-org">Alkhidmat Foundation · Bano Qabil Program</p>
+        <ul class="bullets">
+          <li>Assisted the marketing team with promotional activities.</li>
+          <li>Supported the discipline team during test days.</li>
+          <li>Helped with student coordination and examination management.</li>
+        </ul>
+      </article>
+      <!-- Brand Designer -->
+      <article class="skill-card exp-card">
+        <span class="label">[Since 2024]</span>
+        <h2>Brand Designer</h2>
+        <p class="exp-org">DesignzLab · Independent Brand</p>
+        <ul class="bullets">
+          <li>Develop visual identities for businesses and brands.</li>
+          <li>Work on logo design, typography, and cohesive brand visuals.</li>
+          <li>Focus on bold, playful identities alongside clean, minimal aesthetics.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="container screen page">
+    <h1 class="page-title">Contact.</h1>
+
+    <!-- Links on the left, small form on the right -->
+    <div class="contact-body">
+
+      <!-- LEFT: contact links. CHANGE: put your real links in href and the text -->
+      <div class="contact-links">
+        <a class="contact-row" href="mailto:zirwa.0706@gmail.com" target="_blank" rel="noopener">
+          <span class="contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span><span class="label">Email</span><span class="contact-value">zirwa.0706@gmail.com</span></span>
+        </a>
+        <a class="contact-row" href="https://github.com/zirwa0706-create" target="_blank" rel="noopener">
+          <span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.7 5 5 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.2 2.5 5 2.9 5 2.9a5 5 0 0 0-.1 3.7A5.4 5.4 0 0 0 3.5 10.3c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-1 2.6V22"/></svg></span>
+          <span><span class="label">GitHub</span><span class="contact-value">https://github.com/zirwa0706-create</span></span>
+        </a>
+        <a class="contact-row" href="https://www.linkedin.com/in/zirwa-9b3602387/" target="_blank" rel="noopener">
+          <span class="contact-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></span>
+          <span><span class="label">LinkedIn</span><span class="contact-value">https://www.linkedin.com/in/zirwa-9b3602387/</span></span>
+        </a>
+        <a class="contact-row" href="https://www.instagram.com/designz.lab/" target="_blank" rel="noopener">
+          <span class="contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5"/></svg></span>
+          <span><span class="label">Instagram</span><span class="contact-value">https://www.instagram.com/designz.lab/</span></span>
+        </a>
+      </div>
+
+      <!-- RIGHT: form. CHANGE: create a free form at formspree.io and paste your form link into action -->
+      <form class="contact-form" action="https://formspree.io/f/mlgapoqv" method="POST">
+        <div class="field">
+          <label class="label" for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label class="label" for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="field full">
+          <label class="label" for="message">Message</label>
+          <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send message</button>
+      </form>
+
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

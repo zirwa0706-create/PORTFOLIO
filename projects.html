@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Zirwa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (same as home; "active" moved to Projects) ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <div class="nav-right">
+        <nav id="nav-links" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html" class="active">Projects</a>
+          <a href="experience.html">Experience</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="small-btn">Light mode</button>
+        <button id="menu-toggle" class="small-btn menu-btn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page">
+
+    <h1 class="page-title">Projects.</h1>
+    <p class="page-subtitle">Case studies of my technical work, and design presentations from DesignzLab.</p>
+
+    <!-- ===== SECTION 1: TECHNICAL PROJECTS =====
+         Each card has data-open="id". The popup with the same id is at the bottom of this file. -->
+    <section class="project-section">
+      <div class="section-title"><h2>Technical projects</h2><span>Case studies</span></div>
+      <div class="project-grid">
+
+        <!-- ----- NOOK ----- -->
+        <button class="project-card" data-open="p-nook">
+          <span class="label">Social media platform</span>
+          <h3>NOOK</h3>
+          <p>A full-stack social platform built around a warm, cozy experience.</p>
+          <span class="card-stack">HTML · CSS · JavaScript · Python (Flask) · React</span>
+          <span class="card-more">Read case study</span>
+        </button>
+        <!-- ----- Smart Co-Working Space Management System ----- -->
+        <button class="project-card" data-open="p-cowork">
+          <span class="label">Database semester project</span>
+          <h3>Smart Co-Working Space Management System</h3>
+          <p>A normalized MySQL database with a PHP web app for registration and booking.</p>
+          <span class="card-stack">MySQL · PHP · HTML · CSS · XAMPP</span>
+          <span class="card-more">Read case study</span>
+        </button>
+        <!-- ----- To-Do Application ----- -->
+        <button class="project-card" data-open="p-todo">
+          <span class="label">Web application</span>
+          <h3>To-Do Application</h3>
+          <p>A productivity-focused task manager with calendar tracking and categories.</p>
+          <span class="card-stack">HTML · CSS · JavaScript · Flask</span>
+          <span class="card-more">Read case study</span>
+        </button>
+        <!-- ----- SOLO Audio Player ----- -->
+        <button class="project-card" data-open="p-solo">
+          <span class="label">Web application</span>
+          <h3>SOLO Audio Player</h3>
+          <p>A minimal, dark themed player for peaceful and halal audio.</p>
+          <span class="card-stack">HTML · CSS · JavaScript</span>
+          <span class="card-more">Read case study</span>
+        </button>
+        <!-- ----- Stock Risk Assessment ----- -->
+        <button class="project-card" data-open="p-risk">
+          <span class="label">AI project</span>
+          <h3>Stock Risk Assessment</h3>
+          <p>A FinBERT model that reads current news to assess the expected stock change.</p>
+          <span class="card-stack">Python · FinBERT · NLP</span>
+          <span class="card-more">Read case study</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: DESIGN PROJECTS =====
+         CHANGE: rename the projects, and replace the placeholder text and images. -->
+    <section class="project-section">
+      <div class="section-title"><h2>Design projects</h2><span>Presentations</span></div>
+      <div class="project-grid">
+
+        <!-- ----- Brand Identity One ----- -->
+        <button class="project-card" data-open="d-1">
+          <div class="card-preview">Mockup preview</div>
+          <span class="label">Brand identity</span>
+          <h3>Brand Identity One</h3>
+          <p>[One line about the brand and what you designed.]</p>
+          <span class="card-more">View presentation</span>
+        </button>
+        <!-- ----- Brand Identity Two ----- -->
+        <button class="project-card" data-open="d-2">
+          <div class="card-preview">Mockup preview</div>
+          <span class="label">Brand identity</span>
+          <h3>Brand Identity Two</h3>
+          <p>[One line about the brand and what you designed.]</p>
+          <span class="card-more">View presentation</span>
+        </button>
+        <!-- ----- Brand Identity Three ----- -->
+        <button class="project-card" data-open="d-3">
+          <div class="card-preview">Mockup preview</div>
+          <span class="label">Brand identity</span>
+          <h3>Brand Identity Three</h3>
+          <p>[One line about the brand and what you designed.]</p>
+          <span class="card-more">View presentation</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== POPUPS (opened by clicking a card; main.js handles opening and closing) ========== -->
+
+  <!-- ===== CASE STUDY: NOOK ===== -->
+  <dialog id="p-nook" aria-labelledby="p-nook-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Case study</span>
+          <h2 class="dialog-title" id="p-nook-t">NOOK</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">A full-stack social platform built around a warm, cozy experience.</p>
+
+      <!-- CHANGE: replace this box with your screenshot:
+           <img class="shot-img" src="assets/images/your-file.png" alt="Screens of NOOK"> -->
+      <div class="shot">Screenshot or mockup</div>
+
+      <div class="case-grid">
+        <div class="case-aside">
+          <div><h3 class="label">Role</h3><p>Design &amp; development</p></div>
+          <div><h3 class="label">Type</h3><p>Full-stack web app</p></div>
+          <div>
+            <h3 class="label">Technologies</h3>
+            <ul class="skill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python (Flask)</li>
+              <li>React</li>
+            </ul>
+          </div>
+          <div><h3 class="label">Links</h3><a class="link" href="#" target="_blank">View on GitHub</a></div>
+        </div>
+        <div class="case-main">
+          <div class="case-block"><h3 class="label">Overview</h3><p>A social media platform with a warm and cozy feel. It brings together the core features of a social app with interactive frontend functionality.</p></div>
+          <div class="case-block">
+            <h3 class="label">What I built</h3>
+            <ul class="bullets">
+              <li>User authentication</li>
+              <li>Multimedia posting</li>
+              <li>Likes and comments</li>
+              <li>Friend requests</li>
+              <li>Notifications system</li>
+              <li>Profile management</li>
+              <li>Light and dark mode support</li>
+            </ul>
+          </div>
+          <div class="case-block"><h3 class="label">Challenges &amp; learnings</h3><p>[Write 2–3 sentences: what was difficult in this project and what you learned from it.]</p></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== CASE STUDY: Smart Co-Working Space Management System ===== -->
+  <dialog id="p-cowork" aria-labelledby="p-cowork-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Case study</span>
+          <h2 class="dialog-title" id="p-cowork-t">Smart Co-Working Space Management System</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">A normalized MySQL database with a PHP web app for registration and booking.</p>
+
+      <!-- CHANGE: replace this box with your screenshot:
+           <img class="shot-img" src="assets/images/your-file.png" alt="Screens of Smart Co-Working Space Management System"> -->
+      <div class="shot">Screenshot or mockup</div>
+
+      <div class="case-grid">
+        <div class="case-aside">
+          <div><h3 class="label">Role</h3><p>Project Lead: database design, web development &amp; integration</p></div>
+          <div><h3 class="label">Type</h3><p>Database project with web application</p></div>
+          <div>
+            <h3 class="label">Technologies</h3>
+            <ul class="skill-list">
+              <li>MySQL</li>
+              <li>PHP</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>XAMPP</li>
+            </ul>
+          </div>
+          <div><h3 class="label">Links</h3><a class="link" href="#" target="_blank">View on GitHub</a></div>
+        </div>
+        <div class="case-main">
+          <div class="case-block"><h3 class="label">Overview</h3><p>A semester project for managing a co-working space. I analyzed the requirements, designed the system architecture, and connected a PHP web application to the MySQL database.</p></div>
+          <div class="case-block">
+            <h3 class="label">What I built</h3>
+            <ul class="bullets">
+              <li>Eight entities: MEMBER, MEMBERSHIP_PLAN, MEMBER_PLAN, WORKSPACE_TYPE, WORKSPACE, PLAN_PRICING, BOOKING and PAYMENT, with defined relationships</li>
+              <li>A normalized schema (1NF, 2NF, 3NF) in MySQL, with 4 workspace types and a pricing structure</li>
+              <li>A web application (HTML, CSS, PHP) for member registration and workspace booking</li>
+              <li>Web forms integrated with MySQL through a PHP backend for real-time data operations</li>
+            </ul>
+          </div>
+          <div class="case-block"><h3 class="label">Challenges &amp; learnings</h3><p>[Write 2–3 sentences: what was difficult in this project and what you learned from it.]</p></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== CASE STUDY: To-Do Application ===== -->
+  <dialog id="p-todo" aria-labelledby="p-todo-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Case study</span>
+          <h2 class="dialog-title" id="p-todo-t">To-Do Application</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">A productivity-focused task manager with calendar tracking and categories.</p>
+
+      <!-- CHANGE: replace this box with your screenshot:
+           <img class="shot-img" src="assets/images/your-file.png" alt="Screens of To-Do Application"> -->
+      <div class="shot">Screenshot or mockup</div>
+
+      <div class="case-grid">
+        <div class="case-aside">
+          <div><h3 class="label">Role</h3><p>Solo project</p></div>
+          <div><h3 class="label">Type</h3><p>Web application</p></div>
+          <div>
+            <h3 class="label">Technologies</h3>
+            <ul class="skill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Flask</li>
+            </ul>
+          </div>
+          <div><h3 class="label">Links</h3><a class="link" href="#" target="_blank">View on GitHub</a></div>
+        </div>
+        <div class="case-main">
+          <div class="case-block"><h3 class="label">Overview</h3><p>A productivity-focused task management application with advanced ways to organize tasks.</p></div>
+          <div class="case-block">
+            <h3 class="label">What I built</h3>
+            <ul class="bullets">
+              <li>Task creation and rescheduling</li>
+              <li>Calendar based task tracking</li>
+              <li>Category management</li>
+              <li>Pinned categories</li>
+              <li>Task bucket recovery system</li>
+              <li>Quote management system</li>
+            </ul>
+          </div>
+          <div class="case-block"><h3 class="label">Challenges &amp; learnings</h3><p>[Write 2–3 sentences: what was difficult in this project and what you learned from it.]</p></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== CASE STUDY: SOLO Audio Player ===== -->
+  <dialog id="p-solo" aria-labelledby="p-solo-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Case study</span>
+          <h2 class="dialog-title" id="p-solo-t">SOLO Audio Player</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">A minimal, dark themed player for peaceful and halal audio.</p>
+
+      <!-- CHANGE: replace this box with your screenshot:
+           <img class="shot-img" src="assets/images/your-file.png" alt="Screens of SOLO Audio Player"> -->
+      <div class="shot">Screenshot or mockup</div>
+
+      <div class="case-grid">
+        <div class="case-aside">
+          <div><h3 class="label">Role</h3><p>Design &amp; development</p></div>
+          <div><h3 class="label">Type</h3><p>Web application</p></div>
+          <div>
+            <h3 class="label">Technologies</h3>
+            <ul class="skill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div><h3 class="label">Links</h3><a class="link" href="#" target="_blank">View on GitHub</a></div>
+        </div>
+        <div class="case-main">
+          <div class="case-block"><h3 class="label">Overview</h3><p>A minimal, dark themed audio player centered around peaceful and halal audio content: nasheeds, vocals-only tracks, Quran recitations, and ambience audio.</p></div>
+          <div class="case-block">
+            <h3 class="label">What I built</h3>
+            <ul class="bullets">
+              <li>Audio playback controls</li>
+              <li>Track navigation</li>
+              <li>Volume controls</li>
+              <li>Category-based browsing</li>
+              <li>Responsive interface</li>
+            </ul>
+          </div>
+          <div class="case-block"><h3 class="label">Challenges &amp; learnings</h3><p>[Write 2–3 sentences: what was difficult in this project and what you learned from it.]</p></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== CASE STUDY: Stock Risk Assessment ===== -->
+  <dialog id="p-risk" aria-labelledby="p-risk-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Case study</span>
+          <h2 class="dialog-title" id="p-risk-t">Stock Risk Assessment</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">A FinBERT model that reads current news to assess the expected stock change.</p>
+
+      <!-- CHANGE: replace this box with your screenshot:
+           <img class="shot-img" src="assets/images/your-file.png" alt="Screens of Stock Risk Assessment"> -->
+      <div class="shot">Screenshot or mockup</div>
+
+      <div class="case-grid">
+        <div class="case-aside">
+          <div><h3 class="label">Role</h3><p>Hands-on project in the AI Foundation Program at [Company name]</p></div>
+          <div><h3 class="label">Type</h3><p>AI / NLP project</p></div>
+          <div>
+            <h3 class="label">Technologies</h3>
+            <ul class="skill-list">
+              <li>Python</li>
+              <li>FinBERT</li>
+              <li>NLP</li>
+            </ul>
+          </div>
+          <div><h3 class="label">Links</h3><a class="link" href="#" target="_blank">View on GitHub</a></div>
+        </div>
+        <div class="case-main">
+          <div class="case-block"><h3 class="label">Overview</h3><p>A stock risk assessment system that looks at current news. I trained a FinBERT model on stock and news data, and the final system takes news as input and predicts the level of expected change for the stock.</p></div>
+          <div class="case-block">
+            <h3 class="label">What I built</h3>
+            <ul class="bullets">
+              <li>Trained a FinBERT model on stock and news data</li>
+              <li>A system that takes news data as input</li>
+              <li>Outputs the expected level of stock change, such as low or medium</li>
+            </ul>
+          </div>
+          <div class="case-block"><h3 class="label">Challenges &amp; learnings</h3><p>[Write 2–3 sentences: what was difficult in this project and what you learned from it.]</p></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== DESIGN PRESENTATION: Brand Identity One ===== -->
+  <dialog id="d-1" class="presentation" aria-labelledby="d-1-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Design presentation</span>
+          <h2 class="dialog-title" id="d-1-t">Brand Identity One</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">[Short summary of the brand and the idea behind the design.]</p>
+
+      <!-- Slides: use the Previous / Next buttons or the arrow keys -->
+      <div class="slides">
+        <figure class="slide active">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-1-1.png" alt="Cover"> -->
+          <div class="shot">Slide 1: Cover</div>
+          <figcaption>Cover</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-1-2.png" alt="Logo"> -->
+          <div class="shot">Slide 2: Logo</div>
+          <figcaption>Logo</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-1-3.png" alt="Colors & typography"> -->
+          <div class="shot">Slide 3: Colors &amp; typography</div>
+          <figcaption>Colors &amp; typography</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-1-4.png" alt="Mockups"> -->
+          <div class="shot">Slide 4: Mockups</div>
+          <figcaption>Mockups</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-1-5.png" alt="Summary"> -->
+          <div class="shot">Slide 5: Summary</div>
+          <figcaption>Summary</figcaption>
+        </figure>
+      </div>
+      <div class="slide-bar">
+        <button class="small-btn" data-prev>Previous</button>
+        <span class="slide-count">1 / 5</span>
+        <button class="small-btn" data-next>Next</button>
+      </div>
+
+      <div class="case-block"><h3 class="label">Concept</h3><p>[Describe the idea, the colors and typography you chose, and why.]</p></div>
+    </div>
+  </dialog>
+
+  <!-- ===== DESIGN PRESENTATION: Brand Identity Two ===== -->
+  <dialog id="d-2" class="presentation" aria-labelledby="d-2-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Design presentation</span>
+          <h2 class="dialog-title" id="d-2-t">Brand Identity Two</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">[Short summary of the brand and the idea behind the design.]</p>
+
+      <!-- Slides: use the Previous / Next buttons or the arrow keys -->
+      <div class="slides">
+        <figure class="slide active">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-2-1.png" alt="Cover"> -->
+          <div class="shot">Slide 1: Cover</div>
+          <figcaption>Cover</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-2-2.png" alt="Logo"> -->
+          <div class="shot">Slide 2: Logo</div>
+          <figcaption>Logo</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-2-3.png" alt="Colors & typography"> -->
+          <div class="shot">Slide 3: Colors &amp; typography</div>
+          <figcaption>Colors &amp; typography</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-2-4.png" alt="Mockups"> -->
+          <div class="shot">Slide 4: Mockups</div>
+          <figcaption>Mockups</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-2-5.png" alt="Summary"> -->
+          <div class="shot">Slide 5: Summary</div>
+          <figcaption>Summary</figcaption>
+        </figure>
+      </div>
+      <div class="slide-bar">
+        <button class="small-btn" data-prev>Previous</button>
+        <span class="slide-count">1 / 5</span>
+        <button class="small-btn" data-next>Next</button>
+      </div>
+
+      <div class="case-block"><h3 class="label">Concept</h3><p>[Describe the idea, the colors and typography you chose, and why.]</p></div>
+    </div>
+  </dialog>
+
+  <!-- ===== DESIGN PRESENTATION: Brand Identity Three ===== -->
+  <dialog id="d-3" class="presentation" aria-labelledby="d-3-t">
+    <div class="dialog-inner">
+      <div class="dialog-top">
+        <div>
+          <span class="label">Design presentation</span>
+          <h2 class="dialog-title" id="d-3-t">Brand Identity Three</h2>
+        </div>
+        <button class="small-btn" data-close>Close</button>
+      </div>
+      <p class="dialog-summary">[Short summary of the brand and the idea behind the design.]</p>
+
+      <!-- Slides: use the Previous / Next buttons or the arrow keys -->
+      <div class="slides">
+        <figure class="slide active">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-3-1.png" alt="Cover"> -->
+          <div class="shot">Slide 1: Cover</div>
+          <figcaption>Cover</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-3-2.png" alt="Logo"> -->
+          <div class="shot">Slide 2: Logo</div>
+          <figcaption>Logo</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-3-3.png" alt="Colors & typography"> -->
+          <div class="shot">Slide 3: Colors &amp; typography</div>
+          <figcaption>Colors &amp; typography</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-3-4.png" alt="Mockups"> -->
+          <div class="shot">Slide 4: Mockups</div>
+          <figcaption>Mockups</figcaption>
+        </figure>
+        <figure class="slide">
+          <!-- CHANGE: replace the box with <img class="shot-img" src="assets/images/d-3-5.png" alt="Summary"> -->
+          <div class="shot">Slide 5: Summary</div>
+          <figcaption>Summary</figcaption>
+        </figure>
+      </div>
+      <div class="slide-bar">
+        <button class="small-btn" data-prev>Previous</button>
+        <span class="slide-count">1 / 5</span>
+        <button class="small-btn" data-next>Next</button>
+      </div>
+
+      <div class="case-block"><h3 class="label">Concept</h3><p>[Describe the idea, the colors and typography you chose, and why.]</p></div>
+    </div>
+  </dialog>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Zirwa</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
