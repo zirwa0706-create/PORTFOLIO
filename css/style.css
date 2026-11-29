@@ -553,23 +553,32 @@ textarea { resize: none; min-height: 84px; }
   .contact-body { grid-template-columns: 1fr; margin-top: 2rem; }
   .contact-form { grid-template-columns: 1fr; max-width: none; justify-self: stretch; }
 
-  /* ----- Phone fixes for Home and About (laptop is not affected) ----- */
+  /* ----- Phone fixes (laptop is not affected) ----- */
+
+  /* More empty space on the left and right of everything */
+  .container { width: calc(100% - 4rem); }       /* 2rem of space on each side */
+  body { font-size: 1rem; }                      /* slightly smaller text */
+
+  /* Same title size on every section */
+  .page-title { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+  .page { padding-top: 3rem; }
 
   /* Home */
-  .hero {
-    min-height: calc(100svh - var(--nav-h));  /* svh = the part of the screen you can actually see on a phone */
-    justify-content: center;                  /* the whole group sits in the middle of the screen */
-    padding: 2.5rem 0;
-  }
-  .hero-name { font-size: clamp(3rem, 15vw, 4.5rem); }          /* bigger; a long name wraps onto two lines */
-  .hero-intro { margin-top: 1.8rem; font-size: 1.05rem; }
-  .hero-links { align-self: flex-start; margin-top: 2rem; padding-top: 0; }   /* icons go under the intro, on the left */
+  .hero { min-height: calc(100svh - var(--nav-h)); justify-content: center; padding: 2rem 0; }
+  .name-wrap { padding-top: 2.3rem; }
+  .tag { font-size: 0.75rem; padding: 0.2rem 0.65rem; }
+  /* Name stays on ONE line. If your name is long and gets cut off, make 8vw smaller (e.g. 7vw). */
+  .hero-name { font-size: clamp(1.6rem, 8vw, 3.5rem); white-space: nowrap; letter-spacing: -0.02em; }
+  .hero-intro { margin-top: 1.5rem; font-size: 1rem; }
+  .hero-links { align-self: flex-start; margin-top: 1.6rem; padding-top: 0; gap: 1.1rem; }
 
-  /* About */
-  #about .page-title { font-size: clamp(2.8rem, 13vw, 4rem); }
-  .about-body { margin-top: 1.8rem; gap: 2rem; }
-  .about-text { text-align: left; hyphens: none; font-size: 1rem; }  /* justified text leaves big gaps on narrow screens */
-  .side-links { margin-bottom: 0; }
+  /* Icons: smaller and closer together (Home and About) */
+  .hero-links svg, .side-links svg { width: 20px; height: 20px; }
+  .side-links { gap: 1.1rem; margin-bottom: 0; }
+
+  /* About: justified text, with space around it */
+  .about-body { margin-top: 1.5rem; gap: 1.6rem; }
+  .about-text { font-size: 0.95rem; line-height: 1.65; text-align: justify; hyphens: auto; }
 }
 
 /* Respect people who turn off animations on their device */
