@@ -564,12 +564,12 @@ textarea { resize: none; min-height: 84px; }
   .page { padding-top: 3rem; }
 
   /* Home */
-  .hero { min-height: calc(100svh - var(--nav-h)); justify-content: center; padding: 2rem 0; }
+  .hero { min-height: calc(100svh - var(--nav-h)); justify-content: center; padding: 1rem 0 4rem; }   /* bigger bottom padding lifts everything slightly */
   .name-wrap { padding-top: 2.3rem; }
   .tag { font-size: 0.75rem; padding: 0.2rem 0.65rem; }
-  /* Name stays on ONE line. If your name is long and gets cut off, make 8vw smaller (e.g. 7vw). */
-  .hero-name { font-size: clamp(1.6rem, 8vw, 3.5rem); white-space: nowrap; letter-spacing: -0.02em; }
-  .hero-intro { margin-top: 1.5rem; font-size: 1rem; }
+  /* Name stays on ONE line. If your name is long and gets cut off, make 10vw smaller (e.g. 9vw). */
+  .hero-name { font-size: clamp(1.8rem, 10vw, 4rem); white-space: nowrap; letter-spacing: -0.02em; }
+  .hero-intro { margin-top: 3.2rem; font-size: 0.9rem; line-height: 1.65; }   /* margin-top = gap between the name and the intro */
   .hero-links { align-self: flex-start; margin-top: 1.6rem; padding-top: 0; gap: 1.1rem; }
 
   /* Icons: smaller and closer together (Home and About) */
